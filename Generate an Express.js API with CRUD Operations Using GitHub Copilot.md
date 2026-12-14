@@ -1,7 +1,7 @@
 # Hands-on Lab: Generate an Express.js API with CRUD Operations Using GitHub Copilot
 
 **Course:** GitHub Copilot for Developers  
-**Duration:** 75–90 minutes  
+**Duration:** 3-40 minutes  
 **Level:** Beginner to Intermediate  
 **Lab type:** Instructor-guided hands-on exercise  
 **Technologies:** GitHub Copilot, Node.js, Express.js, MongoDB, VS Code, PowerShell
@@ -20,9 +20,7 @@ By completing this lab, learners will be able to:
 - Generate REST API endpoints using Copilot.
 - Connect an Express.js application to MongoDB.
 - Implement CRUD operations.
-- Generate error-handling logic using Copilot.
-- Identify and address API security concerns.
-- Refactor backend code using Copilot suggestions.
+
 
 ## Part 1: Configure GitHub Copilot Chat
 
